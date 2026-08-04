@@ -5,7 +5,8 @@
 .exp-section {
   position: relative;
   padding: var(--py-hero) var(--px-hero);
-  background-color: #0c0c0c; /* Lighter than #0A0A0A for subtle block contrast */
+  background-color: #0c0c0c;
+  /* Lighter than #0A0A0A for subtle block contrast */
   z-index: 2;
   border-top: 1px solid var(--gray-2);
 }
@@ -57,9 +58,9 @@
   padding: 40px;
   cursor: pointer;
   overflow: hidden;
-  transition: 
-    background-color var(--t-med), 
-    border-color var(--t-med), 
+  transition:
+    background-color var(--t-med),
+    border-color var(--t-med),
     transform var(--t-spring);
 }
 
@@ -84,9 +85,20 @@
   z-index: 5;
 }
 
-.exp-bar-red    { background-color: var(--accent-red);    flex: 2; }
-.exp-bar-blue   { background-color: var(--accent-blue);   flex: 1; }
-.exp-bar-yellow { background-color: var(--accent-yellow); flex: 3; }
+.exp-bar-red {
+  background-color: var(--accent-red);
+  flex: 2;
+}
+
+.exp-bar-blue {
+  background-color: var(--accent-blue);
+  flex: 1;
+}
+
+.exp-bar-yellow {
+  background-color: var(--accent-yellow);
+  flex: 3;
+}
 
 .exp-block:hover .exp-mondrian-bar {
   transform: scaleY(1);
@@ -122,8 +134,8 @@
 }
 
 .exp-meta-location {
-  color: var(--gray-3);
-  font-size: 0.8rem;
+  color: var(--gray-5);
+  font-size: 0.82rem;
   margin-left: auto;
 }
 
@@ -215,17 +227,19 @@
   }
 
   .exp-meta-divider {
-    display: none; /* Hide divider line and stack naturally */
+    display: none;
+    /* Hide divider line and stack naturally */
   }
 
   .exp-meta-org {
-    width: 100%; /* Force organization to stack on second line */
+    width: 100%;
+    /* Force organization to stack on second line */
   }
-  
+
   .exp-overview {
     font-size: 1.05rem;
   }
-  
+
   .exp-bullet {
     font-size: 0.95rem;
   }
