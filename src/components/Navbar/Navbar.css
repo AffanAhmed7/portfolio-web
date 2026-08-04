@@ -11,9 +11,9 @@
   display: flex;
   align-items: center;
   z-index: 999;
-  transition: 
-    background-color 0.4s var(--e-out), 
-    backdrop-filter 0.4s var(--e-out), 
+  transition:
+    background-color 0.4s var(--e-out),
+    backdrop-filter 0.4s var(--e-out),
     border-color 0.4s var(--e-out),
     height 0.4s var(--e-out);
   border-bottom: 1px solid transparent;
@@ -55,7 +55,7 @@
   color: var(--white);
   letter-spacing: -0.02em;
   line-height: 1;
-  transition: 
+  transition:
     color var(--t-med),
     transform var(--t-spring);
 }
@@ -124,9 +124,9 @@
   text-transform: uppercase;
   text-decoration: none;
   cursor: none;
-  transition: 
-    background-color var(--t-med), 
-    color var(--t-med), 
+  transition:
+    background-color var(--t-med),
+    color var(--t-med),
     transform var(--t-fast);
 }
 
@@ -140,96 +140,80 @@
   transform: translateY(0);
 }
 
-/* ─── Responsive (Dual-Line layout on Mobile) ───────────────────────── */
+/* ─── Responsive (Single row on Mobile) ───────────────────────── */
 @media (max-width: 768px) {
   .navbar {
-    height: 120px;
+    height: 64px;
     background-color: transparent;
     border-bottom: 1px solid transparent;
     backdrop-filter: none;
   }
 
   .navbar--scrolled {
-    height: 110px;
-    background-color: rgba(10, 10, 10, 0.75);
+    height: 60px;
+    background-color: rgba(10, 10, 10, 0.85);
     backdrop-filter: blur(12px);
     border-bottom: 1px solid var(--gray-2);
   }
 
   .navbar-container {
-    padding: 0 24px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    gap: 16px;
-    width: 100%;
-    max-width: 100%;
+    padding: 0 16px;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0;
   }
 
-  /* Float logo and CV actions at the top of the header bar */
+  /* Logo stays left, no absolute positioning */
   .navbar-logo {
-    position: absolute;
-    left: 24px;
-    top: 20px;
-    transition: top 0.4s var(--e-out);
+    position: static;
+    flex-shrink: 0;
   }
 
-  .navbar-actions {
-    position: absolute;
-    right: 24px;
-    top: 20px;
-    display: block !important;
-    transition: top 0.4s var(--e-out);
-  }
-
-  /* Center the main navigation links on the secondary line below */
+  /* Nav links + CV btn share a right-side row */
   .navbar-links {
-    position: relative;
-    left: 0;
+    position: static;
+    left: auto;
     transform: none;
     display: flex;
-    justify-content: center;
-    gap: 40px;
-    width: 100%;
-    margin-top: 48px;
-    transition: margin-top 0.4s var(--e-out);
+    align-items: center;
+    gap: 16px;
+    margin-top: 0;
+    flex-shrink: 0;
   }
 
-  .navbar--scrolled .navbar-logo {
-    top: 15px;
+  .navbar-link {
+    font-size: 0.75rem;
   }
 
-  .navbar--scrolled .navbar-actions {
-    top: 15px;
+  /* CV button sits inline after the links */
+  .navbar-actions {
+    position: static;
+    right: auto;
+    top: auto;
+    display: flex !important;
+    align-items: center;
+    flex-shrink: 0;
   }
 
-  .navbar--scrolled .navbar-links {
-    margin-top: 42px;
+  .navbar-cv-btn {
+    padding: 6px 12px;
+    font-size: 10px;
+    white-space: nowrap;
   }
 }
 
 @media (max-width: 380px) {
-  .navbar {
-    height: 110px;
-  }
-
-  .navbar--scrolled {
-    height: 100px;
-  }
-
   .navbar-links {
-    gap: 24px;
-    margin-top: 44px;
+    gap: 10px;
   }
 
-  .navbar--scrolled .navbar-links {
-    margin-top: 38px;
+  .navbar-link {
+    font-size: 0.7rem;
   }
 
   .navbar-cv-btn {
-    padding: 6px 14px;
-    font-size: 10px;
+    padding: 5px 9px;
+    font-size: 9px;
   }
 }
-
-
