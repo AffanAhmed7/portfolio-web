@@ -121,6 +121,12 @@
   color: var(--gray-4);
 }
 
+.exp-meta-location {
+  color: var(--gray-3);
+  font-size: 0.8rem;
+  margin-left: auto;
+}
+
 /* Horizontal Line Divider */
 .exp-divider-line {
   height: 1px;

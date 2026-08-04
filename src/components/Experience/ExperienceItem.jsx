@@ -3,16 +3,16 @@ import { motion } from 'framer-motion';
 
 const itemVariants = {
   hidden: { opacity: 0, y: 30 },
-  show: { 
-    opacity: 1, 
-    y: 0, 
-    transition: { duration: 0.6, ease: [0.22, 1, 0.36, 1] } 
+  show: {
+    opacity: 1,
+    y: 0,
+    transition: { duration: 0.6, ease: [0.22, 1, 0.36, 1] }
   }
 };
 
 export default function ExperienceItem({ entry }) {
   return (
-    <motion.div 
+    <motion.div
       className="exp-block"
       variants={itemVariants}
     >
@@ -29,6 +29,9 @@ export default function ExperienceItem({ entry }) {
         <span className="exp-meta-role">{entry.role}</span>
         <span className="exp-meta-divider">—</span>
         <span className="exp-meta-org">{entry.org}</span>
+        {entry.location && (
+          <span className="exp-meta-location">{entry.location}</span>
+        )}
       </div>
 
       {/* Thin Horizontal Line Divider */}
@@ -36,9 +39,6 @@ export default function ExperienceItem({ entry }) {
 
       {/* Content Body */}
       <div className="exp-body">
-        {/* Overview */}
-        <p className="exp-overview">{entry.overview}</p>
-
         {/* Contributions */}
         <ul className="exp-contributions">
           {entry.contributions.map((bullet, idx) => (

@@ -5,29 +5,39 @@ import './Experience.css';
 
 const EXPERIENCE_DATA = [
   {
-    period: "2024 — Present",
-    role: "Full-Stack Engineer",
-    org: "Independent Projects",
-    overview: "Designed and built high-performance web systems with a focus on real-time infrastructure, distributed job scheduling, and secure sandboxed client modules.",
+    period: "Jul 2026 — Present",
+    role: "Web Developer (Intern)",
+    org: "Evercove",
+    location: "New York, United States — Remote",
     contributions: [
-      "Developed a low-latency collaborative communication engine (NeoPlane) with 80% asset compression workflows using AWS S3 + Sharp.",
-      "Engineered multi-user collaborative Kanban workspace boards (Nexus) with optimistic UI updates and robust role-based access validation.",
-      "Architected transactional distributed task-queue engines (E-Commerce) that offload heavy background analytical processes to BullMQ queues.",
-      "Created a low-overhead runtime isolated extension sandbox (Web Debugger) preventing page style interference using Shadow DOM."
+      "Production-hardened the core data model (indexing, foreign keys, delete constraints) for a two-sided consultant/lead platform (Next.js, Prisma, PostgreSQL) and built the role-gated admin dashboard from scratch: KPI reporting, lead-progression analytics, and paginated management.",
+      "Shipped consultant invitation, lead creation, and soft-cancel workflows end to end.",
+      "Resolved a session-handling bug affecting role-based access and closed a storage-permissions gap exposing private files."
     ],
-    tech: ["React", "Node.js", "Socket.io", "TypeScript", "PostgreSQL", "Prisma", "Redis", "BullMQ", "Shadow DOM", "AWS S3"]
+    tech: ["Next.js", "Prisma", "PostgreSQL"]
+  },
+  {
+    period: "Jun 2026 — Present",
+    role: "Full Stack Engineer",
+    org: "Horquva — AI Solutions",
+    location: "Karachi, Pakistan — Remote",
+    contributions: [
+      "Build and maintain REST APIs and backend services (Node.js, Express, PostgreSQL/Supabase), including auth and RBAC.",
+      "Develop responsive interfaces and reusable components in Next.js and TypeScript.",
+      "Contribute to architecture discussions, code reviews, and technical documentation.",
+      "Work on OBA Core, mapping AI agent ownership and dependency risk across an organization.",
+      "Join client and prospect meetings for technical demos and product Q&A."
+    ],
+    tech: ["Node.js", "Express", "PostgreSQL", "Supabase", "Next.js", "TypeScript"]
   },
   {
     period: "Jul 2025 — Sep 2025",
-    role: "Intern",
+    role: "Data & Compliance Intern",
     org: "Federal Board of Revenue (FBR)",
-    overview: "Processed and validated administrative financial records to support compliance reporting audits and minimize structural database anomalies.",
     contributions: [
-      "Processed and validated large-scale taxation datasets, ensuring consistency across structured financial records and reports.",
-      "Analyzed complex tabular datasets to identify discrepancies and backed internal compliance analytics reporting.",
-      "Collaborated with administrative teams to streamline data-cleansing operations and reduce manual data management bottlenecks."
+      "Cleaned and validated taxation datasets and produced structured compliance reports used directly across multiple departments."
     ],
-    tech: ["Excel", "SQL", "Data Validation", "Financial Systems", "Administrative Reporting"]
+    tech: ["Excel", "SQL", "Data Validation", "Compliance Reporting"]
   }
 ];
 
@@ -45,9 +55,9 @@ export default function Experience() {
   return (
     <section className="exp-section" id="experience" aria-labelledby="exp-heading">
       <div className="exp-container">
-        
+
         {/* Header */}
-        <motion.div 
+        <motion.div
           className="exp-header"
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -59,7 +69,7 @@ export default function Experience() {
         </motion.div>
 
         {/* Structured Log Blocks Container */}
-        <motion.div 
+        <motion.div
           className="exp-log-container"
           variants={containerVariants}
           initial="hidden"
@@ -67,9 +77,9 @@ export default function Experience() {
           viewport={{ once: true, margin: '-80px' }}
         >
           {EXPERIENCE_DATA.map((entry, idx) => (
-            <ExperienceItem 
-              key={idx} 
-              entry={entry} 
+            <ExperienceItem
+              key={idx}
+              entry={entry}
             />
           ))}
         </motion.div>
