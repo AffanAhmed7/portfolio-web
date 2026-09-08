@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import './Navbar.css';
-import resumeFile from '../../media/ResumeN.pdf';
+import resumeFile from '../../media/Resume .pdf';
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
