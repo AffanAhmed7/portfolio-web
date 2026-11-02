@@ -24,11 +24,12 @@ const EXPERIENCE_DATA = [
     org: "Evercove",
     location: "New York, United States — Remote",
     contributions: [
-      "Production-hardened the core data model (indexing, foreign keys, delete constraints) for a two-sided consultant/lead platform (Next.js, Prisma, PostgreSQL) and built the role-gated admin dashboard from scratch: KPI reporting, lead-progression analytics, and paginated management.",
-      "Shipped consultant invitation, lead creation, and soft-cancel workflows end to end.",
-      "Resolved a session-handling bug affecting role-based access and closed a storage-permissions gap exposing private files."
+      "Designed a 19-model PostgreSQL schema using Prisma/Supabase and built the admin dashboard from scratch, including lead pipeline management, consultant/client management, engagement tracking, and role-based sub-admin permissions.",
+      "Built end-to-end Stripe payment infrastructure supporting client checkout, admin-raised invoices, refunds, and automated consultant payouts through Stripe Connect, with secure bank-detail storage.",
+      "Developed client and consultant portals for enquiry review, engagement and deliverable tracking, and invoicing.",
+      "Unified the admin, client, and consultant experiences through a shared design system to maintain a consistent and scalable product interface."
     ],
-    tech: ["Next.js", "Prisma", "PostgreSQL"]
+    tech: ["Next.js", "Prisma", "PostgreSQL", "Stripe", "Supabase"]
   },
   {
     period: "Jul 2025 — Sep 2025",
