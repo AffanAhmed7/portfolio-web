@@ -5,60 +5,32 @@ import './Experience.css';
 
 const EXPERIENCE_DATA = [
   {
-    period: "Aug 2026 — Present",
+    period: "Jun 2026 — Present",
     role: "Full Stack Engineer",
     org: "Horquva — AI Solutions",
     location: "Karachi, Pakistan — Remote",
     contributions: [
-      "Build features across the full stack of OBA Core, an enterprise platform that helps organizations keep operations running when key people leave.",
-      "Deliver features end to end, from PostgreSQL schema and Node.js APIs to Next.js interfaces, for workflows such as employee offboarding, handover, and ownership verification.",
+      "Build features end to end across OBA Core, an enterprise platform that helps organizations keep operations running when key people leave — from PostgreSQL schema and Node.js APIs to Next.js interfaces.",
       "Integrate enterprise systems, including Microsoft Entra ID and Google Workspace, for single sign-on and automated data sync, with role-based access control and audit logging.",
-      "Build a streaming AI assistant that answers questions about an organization using cited sources.",
-      "Design and build the company website, horquva.com, and represent the product in client and investor meetings."
+      "Build a streaming AI assistant that answers questions about an organization using cited sources, and design the company website, horquva.com.",
+      "Take part in code reviews, architecture discussions, and technical documentation.",
+      "Represent the product in client, prospect, and investor meetings, including technical demos."
     ],
-    tech: ["TypeScript", "Node.js", "Next.js", "PostgreSQL"]
+    tech: ["TypeScript", "Node.js", "Express", "Next.js", "PostgreSQL"]
   },
   {
-    period: "Jun 2026 — Jul 2026",
-    role: "Web Developer (Intern)",
-    org: "Horquva — AI Solutions",
-    location: "Karachi, Pakistan — Remote",
-    contributions: [
-      "Worked on OBA Core, Horquva's platform for mapping AI agents, ownership, and dependencies across an organization.",
-      "Built and maintained REST API endpoints in Node.js, Express, and PostgreSQL, including authentication and role-based access control.",
-      "Developed responsive, reusable UI components in Next.js and TypeScript.",
-      "Took part in code reviews and architecture discussions, and wrote technical documentation for the team.",
-      "Supported client and prospect meetings with product demos and answers to technical questions."
-    ],
-    tech: ["Node.js", "Express", "PostgreSQL", "Next.js", "TypeScript"]
-  },
-  {
-    period: "Oct 2026 — Nov 2026",
+    period: "Jul 2026 — Nov 2026",
     role: "Web Developer",
     org: "Evercove",
     location: "New York, United States — Remote",
     contributions: [
-      "Delivered full-stack features on Evercove's live consulting platform, from database design to user interface.",
-      "Conducted a security review of the production platform and fixed the vulnerabilities it found, including account enumeration, brute-force exposure, unauthenticated access to live chat, and internal error details visible to users.",
-      "Designed and built the consultant vetting system, covering the database schema, validation shared between client and server, secure file uploads with signed receipts, and an accessible multi-step application form.",
-      "Developed a support escalation system that hands chatbot conversations to administrators, with role-based access control."
-    ],
-    tech: ["Next.js", "TypeScript", "PostgreSQL"]
-  },
-  {
-    period: "Jul 2026 — Sep 2026",
-    role: "Back End Developer (Intern)",
-    org: "Evercove",
-    location: "New York, United States — Remote",
-    contributions: [
-      "Took ownership of the platform's data layer and payment infrastructure during the internship.",
-      "Designed the core relational database for consultants, leads, client engagements, hiring, and payments.",
-      "Led the migration of the production database from Neon to Supabase.",
-      "Built the Stripe payment system, including client checkout, refunds, and consultant payouts, with payouts released only after the client has paid and bank details encrypted at rest.",
-      "Found and fixed authorization flaws, including the use of stale permissions and the exposure of client billing data to consultants.",
+      "Delivered full-stack features on Evercove's live consulting platform, from database design to user interface, including the consultant vetting system and a support escalation workflow.",
+      "Designed the core relational database for consultants, leads, client engagements, hiring, and payments, and led its migration from Neon to Supabase.",
+      "Built the Stripe payment system end to end — checkout, refunds, and consultant payouts — with payouts released only after the client has paid and bank details encrypted at rest.",
+      "Conducted a security review of the production platform and fixed the vulnerabilities found, including account enumeration, brute-force exposure, and stale-permission authorization flaws.",
       "Developed the administrative dashboard and the client and consultant portals that support the company's daily operations."
     ],
-    tech: ["TypeScript", "Prisma", "PostgreSQL", "Stripe", "Supabase"]
+    tech: ["Next.js", "TypeScript", "Prisma", "PostgreSQL", "Stripe", "Supabase"]
   },
   {
     period: "Jul 2025 — Sep 2025",
